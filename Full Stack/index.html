@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bella Vista Restaurant - Authentic Italian Cuisine</title>
+        <meta
+            name="description"
+            content="Experience authentic Italian cuisine at Bella Vista Restaurant. Fresh ingredients, traditional recipes, and warm hospitality in the heart of the city."
+        />
+        <link rel="stylesheet" href="styles.css" />
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+            rel="stylesheet"
+        />
+        <!-- Font Awesome for icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+    </head>
+    <body>
+        <!-- Header with Navigation -->
+        <header class="header">
+            <nav class="navbar">
+                <div class="nav-container">
+                    <!-- Logo -->
+                    <div class="nav-logo">
+                        <h1>Bella Vista</h1>
+                    </div>
+
+                    <!-- Navigation Menu -->
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#menu" class="nav-link">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#services" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Mobile Menu Toggle -->
+                    <div class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to Bella Vista</h1>
+                <p class="hero-description">
+                    Experience authentic Italian cuisine crafted with passion,
+                    tradition, and the finest ingredients from Italy
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary"
+                        >Make Reservation</a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main>
+            <!-- About Section -->
+            <section id="about" class="about">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Our Story</h2>
+                        <div class="section-divider"></div>
+                        <p class="section-subtitle">
+                            Three generations of Italian culinary tradition
+                            brought to life in every dish
+                        </p>
+                    </div>
+
+                    <div class="about-content">
+                        <div class="about-text">
+                            <h3>Authentic Italian Heritage</h3>
+                            <p>
+                                Founded in 1985 by the Rossi family, Bella Vista
+                                has been serving authentic Italian cuisine with
+                                a commitment to traditional recipes passed down
+                                through generations. Our passion for excellence
+                                drives us to source the finest ingredients from
+                                Italy and local farms.
+                            </p>
+                            <p>
+                                Every dish tells a story of our heritage, from
+                                hand-rolled pasta made fresh daily to our
+                                signature wood-fired pizzas. We believe that
+                                great food brings people together, creating
+                                memories that last a lifetime.
+                            </p>
+
+                            <div class="features">
+                                <div class="feature-card">
+                                    <i class="fas fa-award"></i>
+                                    <h4>Award Winning</h4>
+                                    <p>Best Italian Restaurant 2023</p>
+                                </div>
+                                <div class="feature-card">
+                                    <i class="fas fa-users"></i>
+                                    <h4>Family Owned</h4>
+                                    <p>38 Years of Tradition</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                                alt="Chef preparing fresh Italian cuisine"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Menu Section -->
+            <section id="menu" class="menu">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Menu Highlights</h2>
+                        <div class="section-divider"></div>
+                        <p class="section-subtitle">
+                            Discover our most beloved dishes, crafted with
+                            authentic Italian techniques
+                        </p>
+                    </div>
+
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <img
+                                src="https://images.unsplash.com/photo-1516684732162-798a0062be99?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Risotto ai Funghi"
+                            />
+                            <div class="menu-content">
+                                <h3>Risotto ai Funghi</h3>
+                                <p>
+                                    Creamy Arborio rice with wild mushrooms,
+                                    truffle oil, and Parmesan
+                                </p>
+                                <span class="price">$28</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img
+                                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Pizza Margherita"
+                            />
+                            <div class="menu-content">
+                                <h3>Pizza Margherita</h3>
+                                <p>
+                                    Classic wood-fired pizza with San Marzano
+                                    tomatoes and fresh mozzarella
+                                </p>
+                                <span class="price">$22</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img
+                                src="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Pasta della Casa"
+                            />
+                            <div class="menu-content">
+                                <h3>Pasta della Casa</h3>
+                                <p>
+                                    Hand-made tagliatelle with signature
+                                    pomodoro sauce and fresh herbs
+                                </p>
+                                <span class="price">$24</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img
+                                src="https://images.unsplash.com/photo-1544943910-4c1dc44aab44?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Branzino al Limone"
+                            />
+                            <div class="menu-content">
+                                <h3>Branzino al Limone</h3>
+                                <p>
+                                    Fresh Mediterranean sea bass grilled with
+                                    lemon and herbs
+                                </p>
+                                <span class="price">$32</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img
+                                src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Tiramisu"
+                            />
+                            <div class="menu-content">
+                                <h3>Tiramisu della Nonna</h3>
+                                <p>
+                                    Traditional tiramisu with espresso-soaked
+                                    ladyfingers
+                                </p>
+                                <span class="price">$12</span>
+                            </div>
+                        </div>
+
+                        <div class="menu-item">
+                            <img
+                                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Osso Buco"
+                            />
+                            <div class="menu-content">
+                                <h3>Osso Buco Milanese</h3>
+                                <p>
+                                    Slow-braised veal shank with saffron risotto
+                                    and gremolata
+                                </p>
+                                <span class="price">$38</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-cta">
+                        <a href="#contact" class="btn btn-primary"
+                            >View Full Menu</a
+                        >
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section id="services" class="services">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Our Services</h2>
+                        <div class="section-divider"></div>
+                        <p class="section-subtitle">
+                            From intimate dinners to grand celebrations, we
+                            create unforgettable experiences
+                        </p>
+                    </div>
+
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <i class="fas fa-utensils"></i>
+                            <h3>Fine Dining</h3>
+                            <p>
+                                Exceptional cuisine served in an elegant
+                                atmosphere perfect for special occasions
+                            </p>
+                        </div>
+
+                        <div class="service-card">
+                            <i class="fas fa-birthday-cake"></i>
+                            <h3>Private Events</h3>
+                            <p>
+                                Customized events and celebrations with
+                                personalized menus and dedicated service
+                            </p>
+                        </div>
+
+                        <div class="service-card">
+                            <i class="fas fa-clock"></i>
+                            <h3>Catering</h3>
+                            <p>
+                                Professional catering services bringing
+                                authentic Italian flavors to your venue
+                            </p>
+                        </div>
+
+                        <div class="service-card">
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <h3>Wine Pairings</h3>
+                            <p>
+                                Curated wine selection from Italy's finest
+                                regions, perfectly paired with our dishes
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="gallery">
+                        <h3 class="gallery-title">Restaurant Gallery</h3>
+                        <div class="gallery-grid">
+                            <img
+                                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Restaurant interior"
+                            />
+                            <img
+                                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Kitchen"
+                            />
+                            <img
+                                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Outdoor dining"
+                            />
+                            <img
+                                src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+                                alt="Evening ambiance"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Contact Us</h2>
+                        <div class="section-divider"></div>
+                        <p class="section-subtitle">
+                            Ready to experience authentic Italian cuisine? Get
+                            in touch or make a reservation
+                        </p>
+                    </div>
+
+                    <div class="contact-content">
+                        <!-- Contact Form -->
+                        <div class="contact-form-container">
+                            <h3>Send us a Message</h3>
+                            <form class="contact-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName"
+                                            >First Name</label
+                                        >
+                                        <input
+                                            type="text"
+                                            id="firstName"
+                                            name="firstName"
+                                            required
+                                        />
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="lastName">Last Name</label>
+                                        <input
+                                            type="text"
+                                            id="lastName"
+                                            name="lastName"
+                                            required
+                                        />
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        required
+                                    />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Phone (Optional)</label>
+                                    <input type="tel" id="phone" name="phone" />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="subject">Subject</label>
+                                    <select
+                                        id="subject"
+                                        name="subject"
+                                        required
+                                    >
+                                        <option value="">
+                                            Select a subject
+                                        </option>
+                                        <option value="reservation">
+                                            Reservation
+                                        </option>
+                                        <option value="private-event">
+                                            Private Event
+                                        </option>
+                                        <option value="catering">
+                                            Catering Inquiry
+                                        </option>
+                                        <option value="feedback">
+                                            Feedback
+                                        </option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        rows="5"
+                                        required
+                                        placeholder="Tell us about your inquiry..."
+                                    ></textarea>
+                                </div>
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-primary btn-full"
+                                >
+                                    Send Message
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Contact Information -->
+                        <div class="contact-info">
+                            <h3>Get In Touch</h3>
+
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>
+                                        123 Italian Street<br />Culinary
+                                        District<br />New York, NY 10001
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+1234567890">(123) 456-7890</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:info@bellavista.com"
+                                        >info@bellavista.com</a
+                                    >
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Hours</h4>
+                                    <p>
+                                        Mon-Thu: 5:00 PM - 10:00 PM<br />
+                                        Fri-Sat: 5:00 PM - 11:00 PM<br />
+                                        Sun: 4:00 PM - 9:00 PM
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Social Media -->
+                            <div class="social-media">
+                                <h4>Follow Us</h4>
+                                <div class="social-links">
+                                    <a href="#" aria-label="Facebook"
+                                        ><i class="fab fa-facebook-f"></i
+                                    ></a>
+                                    <a href="#" aria-label="Instagram"
+                                        ><i class="fab fa-instagram"></i
+                                    ></a>
+                                    <a href="#" aria-label="Twitter"
+                                        ><i class="fab fa-twitter"></i
+                                    ></a>
+                                    <a href="#" aria-label="Yelp"
+                                        ><i class="fab fa-yelp"></i
+                                    ></a>
+                                </div>
+                            </div>
+
+                            <!-- Map Placeholder -->
+                            <div class="map-placeholder">
+                                <h4>Find Us</h4>
+                                <div class="map-container">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <p>Interactive Map Loading...</p>
+                                    <small
+                                        >Google Maps integration required</small
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <!-- Restaurant Info -->
+                    <div class="footer-section">
+                        <h3>Bella Vista</h3>
+                        <p>
+                            Authentic Italian cuisine crafted with passion,
+                            tradition, and the finest ingredients. Experience
+                            the taste of Italy in every bite.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"
+                                ><i class="fab fa-facebook-f"></i
+                            ></a>
+                            <a href="#" aria-label="Instagram"
+                                ><i class="fab fa-instagram"></i
+                            ></a>
+                            <a href="#" aria-label="Twitter"
+                                ><i class="fab fa-twitter"></i
+                            ></a>
+                            <a href="#" aria-label="Yelp"
+                                ><i class="fab fa-yelp"></i
+                            ></a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="footer-section">
+                        <h4>Services</h4>
+                        <ul>
+                            <li>Fine Dining</li>
+                            <li>Private Events</li>
+                            <li>Catering</li>
+                            <li>Wine Pairings</li>
+                            <li>Cooking Classes</li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-section">
+                        <h4>Contact Info</h4>
+                        <div class="footer-contact">
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span
+                                    >123 Italian Street<br />New York, NY
+                                    10001</span
+                                >
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+1234567890">(123) 456-7890</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:info@bellavista.com"
+                                    >info@bellavista.com</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>
+                            &copy; 2024 Bella Vista Restaurant. All rights
+                            reserved.
+                        </p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
